@@ -58,3 +58,9 @@ sudo nginx -t && sudo systemctl restart nginx
 6. Verification
 
 Accessed http://192.168.56.101 from the host browser and verified posting and storing notices in MySQL.
+
+
+
+### Deployment & Resource Metrics Proof
+<img width="1600" height="900" alt="Stage 1 Running" src="https://github.com/user-attachments/assets/61d55a25-ce39-403a-ac14-c0cdb56ba24d" />
+<img width="921" height="242" alt="Stage 1 Resource Metrics" src="https://github.com/user-attachments/assets/169eaa52-7770-4180-b385-ef32cf23e997" />

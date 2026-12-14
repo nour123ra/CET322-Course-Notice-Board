@@ -3,6 +3,6 @@ kind: ConfigMap
 metadata:
   name: notice-board-config
 data:
-  DB_HOST: "192.168.56.101"
+  DB_HOST: "host.docker.internal"
   DB_NAME: "notice_board_db"
-  DB_PORT: "3306"
+  DB_PORT: "3307"

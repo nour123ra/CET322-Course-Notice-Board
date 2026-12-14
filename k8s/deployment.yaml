@@ -20,9 +20,9 @@ spec:
             - containerPort: 5000
           env:
             - name: DB_HOST
-              value: "192.168.56.101"
+              value: "host.docker.internal"
             - name: DB_PORT
-              value: "3306"
+              value: "3307"
             - name: DB_NAME
               value: "notice_board_db"
             - name: DB_USER
